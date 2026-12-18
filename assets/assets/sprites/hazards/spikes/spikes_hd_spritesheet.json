@@ -1,0 +1,118 @@
+{
+ "character": "spikes",
+ "frame_width": 128,
+ "frame_height": 96,
+ "pivot_px": [
+  64,
+  80
+ ],
+ "pivot_normalized": [
+  0.5,
+  0.1667
+ ],
+ "facing": "n/a",
+ "columns": 8,
+ "rows": 2,
+ "animations": {
+  "trap_cycle": {
+   "row": 0,
+   "frames": 8,
+   "fps": 12,
+   "loop": true,
+   "rects": [
+    [
+     0,
+     0,
+     128,
+     96
+    ],
+    [
+     128,
+     0,
+     128,
+     96
+    ],
+    [
+     256,
+     0,
+     128,
+     96
+    ],
+    [
+     384,
+     0,
+     128,
+     96
+    ],
+    [
+     512,
+     0,
+     128,
+     96
+    ],
+    [
+     640,
+     0,
+     128,
+     96
+    ],
+    [
+     768,
+     0,
+     128,
+     96
+    ],
+    [
+     896,
+     0,
+     128,
+     96
+    ]
+   ],
+   "note": "hurt_box active on frames 3-5; telegraph on frames 1-2",
+   "cycle_seconds": 2.0,
+   "hurt_frames": [
+    3,
+    4,
+    5
+   ],
+   "telegraph_frames": [
+    1,
+    2
+   ]
+  },
+  "static_variants": {
+   "row": 1,
+   "frames": 3,
+   "fps": 1,
+   "loop": false,
+   "rects": [
+    [
+     0,
+     96,
+     128,
+     96
+    ],
+    [
+     128,
+     96,
+     128,
+     96
+    ],
+    [
+     256,
+     96,
+     128,
+     96
+    ]
+   ]
+  }
+ },
+ "ground_y_px": 80,
+ "ground_y_note": "y of the walkable ground line inside the frame; anchor by pivot_px, not frame bottom",
+ "display_scale": 0.375,
+ "display_size_px": [
+  48,
+  36
+ ]
+}

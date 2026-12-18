@@ -1,0 +1,19 @@
+{
+ "file": "arena_forest_captain.png",
+ "size_px": [
+  3200,
+  586
+ ],
+ "size_world_units": [
+  1200,
+  220
+ ],
+ "display_scale": 0.375,
+ "anchor": "bottom-left",
+ "place_at_world": [
+  3425,
+  140
+ ],
+ "scroll": "world-locked (1.0); render behind ground and characters, in front of parallax mid_trees",
+ "note": "Arena is x 3450..4600; layer is 1200u wide so it covers the arena plus 25u either side. Tall gate posts mark the invisible walls at both edges."
+}

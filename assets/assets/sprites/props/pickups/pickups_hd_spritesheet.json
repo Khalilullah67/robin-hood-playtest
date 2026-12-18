@@ -1,0 +1,237 @@
+{
+  "character": "pickups",
+  "frame_width": 192,
+  "frame_height": 192,
+  "pivot_px": [
+    96,
+    176
+  ],
+  "pivot_normalized": [
+    0.5,
+    0.0833
+  ],
+  "facing": "right",
+  "columns": 6,
+  "rows": 5,
+  "animations": {
+    "heart": {
+      "row": 0,
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "rects": [
+        [
+          0,
+          0,
+          192,
+          192
+        ],
+        [
+          192,
+          0,
+          192,
+          192
+        ],
+        [
+          384,
+          0,
+          192,
+          192
+        ],
+        [
+          576,
+          0,
+          192,
+          192
+        ],
+        [
+          768,
+          0,
+          192,
+          192
+        ],
+        [
+          960,
+          0,
+          192,
+          192
+        ]
+      ],
+      "note": "+1 heart; floating bob loop; collect \u2192 vfx heart_pickup"
+    },
+    "quiver": {
+      "row": 1,
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "rects": [
+        [
+          0,
+          192,
+          192,
+          192
+        ],
+        [
+          192,
+          192,
+          192,
+          192
+        ],
+        [
+          384,
+          192,
+          192,
+          192
+        ],
+        [
+          576,
+          192,
+          192,
+          192
+        ],
+        [
+          768,
+          192,
+          192,
+          192
+        ],
+        [
+          960,
+          192,
+          192,
+          192
+        ]
+      ],
+      "note": "+5 arrows; floating bob loop"
+    },
+    "gold_key": {
+      "row": 2,
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "rects": [
+        [
+          0,
+          384,
+          192,
+          192
+        ],
+        [
+          192,
+          384,
+          192,
+          192
+        ],
+        [
+          384,
+          384,
+          192,
+          192
+        ],
+        [
+          576,
+          384,
+          192,
+          192
+        ],
+        [
+          768,
+          384,
+          192,
+          192
+        ],
+        [
+          960,
+          384,
+          192,
+          192
+        ]
+      ],
+      "note": "secret cache key; spin loop; collect \u2192 vfx coin_burst"
+    },
+    "chest": {
+      "row": 3,
+      "frames": 5,
+      "fps": 10,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          576,
+          192,
+          192
+        ],
+        [
+          192,
+          576,
+          192,
+          192
+        ],
+        [
+          384,
+          576,
+          192,
+          192
+        ],
+        [
+          576,
+          576,
+          192,
+          192
+        ],
+        [
+          768,
+          576,
+          192,
+          192
+        ]
+      ],
+      "note": "0 closed (idle), 1 shake on key use/hit, 2 lid opening, 3 open with glow (spawn coins), 4 open rest",
+      "open_frame": 3
+    },
+    "cage": {
+      "row": 4,
+      "frames": 5,
+      "fps": 10,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          768,
+          192,
+          192
+        ],
+        [
+          192,
+          768,
+          192,
+          192
+        ],
+        [
+          384,
+          768,
+          192,
+          192
+        ],
+        [
+          576,
+          768,
+          192,
+          192
+        ],
+        [
+          768,
+          768,
+          192,
+          192
+        ]
+      ],
+      "note": "villager cage. 0 locked idle (draw the villager INSIDE, behind bars: render villager first, then cage frame 0 on top). Shoot/hit the padlock: 1 shake, 2 breaking, 3 broken (release villager \u2192 vfx confetti), 4 broken rest. Inner size \u2248 28x37 units.",
+      "release_frame": 3,
+      "padlock_px": [
+        96,
+        101
+      ]
+    }
+  }
+}

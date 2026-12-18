@@ -1,0 +1,354 @@
+{
+ "character": "projectiles",
+ "frame_width": 208,
+ "frame_height": 96,
+ "pivot_px": [
+  104,
+  48
+ ],
+ "pivot_normalized": [
+  0.5,
+  0.5
+ ],
+ "facing": "right",
+ "columns": 6,
+ "rows": 8,
+ "animations": {
+  "robin_fly": {
+   "row": 0,
+   "frames": 4,
+   "fps": 20,
+   "loop": true,
+   "rects": [
+    [
+     0,
+     0,
+     208,
+     96
+    ],
+    [
+     208,
+     0,
+     208,
+     96
+    ],
+    [
+     416,
+     0,
+     208,
+     96
+    ],
+    [
+     624,
+     0,
+     208,
+     96
+    ]
+   ],
+   "note": "tip at +64px from pivot; rotate sprite to travel direction (aim up/down/forward); spawn at bow hand",
+   "damage_hitbox": [
+    56,
+    0,
+    12,
+    8
+   ]
+  },
+  "robin_charged": {
+   "row": 1,
+   "frames": 4,
+   "fps": 20,
+   "loop": true,
+   "rects": [
+    [
+     0,
+     96,
+     208,
+     96
+    ],
+    [
+     208,
+     96,
+     208,
+     96
+    ],
+    [
+     416,
+     96,
+     208,
+     96
+    ],
+    [
+     624,
+     96,
+     208,
+     96
+    ]
+   ],
+   "note": "charged shot; pierces one enemy"
+  },
+  "enemy_fly": {
+   "row": 2,
+   "frames": 4,
+   "fps": 20,
+   "loop": true,
+   "rects": [
+    [
+     0,
+     192,
+     208,
+     96
+    ],
+    [
+     208,
+     192,
+     208,
+     96
+    ],
+    [
+     416,
+     192,
+     208,
+     96
+    ],
+    [
+     624,
+     192,
+     208,
+     96
+    ]
+   ],
+   "note": "archer arrow; dark shaft so it reads against foliage; telegraph with red fletching"
+  },
+  "stuck_robin": {
+   "row": 3,
+   "frames": 6,
+   "fps": 14,
+   "loop": false,
+   "rects": [
+    [
+     0,
+     288,
+     208,
+     96
+    ],
+    [
+     208,
+     288,
+     208,
+     96
+    ],
+    [
+     416,
+     288,
+     208,
+     96
+    ],
+    [
+     624,
+     288,
+     208,
+     96
+    ],
+    [
+     832,
+     288,
+     208,
+     96
+    ],
+    [
+     1040,
+     288,
+     208,
+     96
+    ]
+   ],
+   "note": "attach to surface at the tip (+22px from pivot); fade out after 2 s"
+  },
+  "stuck_enemy": {
+   "row": 4,
+   "frames": 6,
+   "fps": 14,
+   "loop": false,
+   "rects": [
+    [
+     0,
+     384,
+     208,
+     96
+    ],
+    [
+     208,
+     384,
+     208,
+     96
+    ],
+    [
+     416,
+     384,
+     208,
+     96
+    ],
+    [
+     624,
+     384,
+     208,
+     96
+    ],
+    [
+     832,
+     384,
+     208,
+     96
+    ],
+    [
+     1040,
+     384,
+     208,
+     96
+    ]
+   ],
+   "note": "same as stuck_robin"
+  },
+  "hit_spark": {
+   "row": 5,
+   "frames": 6,
+   "fps": 20,
+   "loop": false,
+   "rects": [
+    [
+     0,
+     480,
+     208,
+     96
+    ],
+    [
+     208,
+     480,
+     208,
+     96
+    ],
+    [
+     416,
+     480,
+     208,
+     96
+    ],
+    [
+     624,
+     480,
+     208,
+     96
+    ],
+    [
+     832,
+     480,
+     208,
+     96
+    ],
+    [
+     1040,
+     480,
+     208,
+     96
+    ]
+   ],
+   "note": "spawn at tip on hit"
+  },
+  "hit_puff": {
+   "row": 6,
+   "frames": 6,
+   "fps": 14,
+   "loop": false,
+   "rects": [
+    [
+     0,
+     576,
+     208,
+     96
+    ],
+    [
+     208,
+     576,
+     208,
+     96
+    ],
+    [
+     416,
+     576,
+     208,
+     96
+    ],
+    [
+     624,
+     576,
+     208,
+     96
+    ],
+    [
+     832,
+     576,
+     208,
+     96
+    ],
+    [
+     1040,
+     576,
+     208,
+     96
+    ]
+   ],
+   "note": "spawn at tip on terrain hit"
+  },
+  "pickup_arrows": {
+   "row": 7,
+   "frames": 6,
+   "fps": 8,
+   "loop": true,
+   "rects": [
+    [
+     0,
+     672,
+     208,
+     96
+    ],
+    [
+     208,
+     672,
+     208,
+     96
+    ],
+    [
+     416,
+     672,
+     208,
+     96
+    ],
+    [
+     624,
+     672,
+     208,
+     96
+    ],
+    [
+     832,
+     672,
+     208,
+     96
+    ],
+    [
+     1040,
+     672,
+     208,
+     96
+    ]
+   ],
+   "note": "ammo pickup; center pivot; +5 arrows"
+  }
+ },
+ "display_scale": 0.375,
+ "display_size_px": [
+  78,
+  36
+ ],
+ "tip_offset_px": 64
+}

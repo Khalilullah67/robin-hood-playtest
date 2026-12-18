@@ -1,0 +1,236 @@
+{
+  "character": "hound",
+  "frame_width": 256,
+  "frame_height": 256,
+  "pivot_px": [
+    128,
+    240
+  ],
+  "pivot_normalized": [
+    0.5,
+    0.0625
+  ],
+  "facing": "right",
+  "columns": 6,
+  "rows": 6,
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 8,
+      "loop": true,
+      "rects": [
+        [
+          0,
+          0,
+          256,
+          256
+        ],
+        [
+          256,
+          0,
+          256,
+          256
+        ],
+        [
+          512,
+          0,
+          256,
+          256
+        ],
+        [
+          768,
+          0,
+          256,
+          256
+        ],
+        [
+          1024,
+          0,
+          256,
+          256
+        ],
+        [
+          1280,
+          0,
+          256,
+          256
+        ]
+      ]
+    },
+    "run": {
+      "row": 1,
+      "frames": 6,
+      "fps": 14,
+      "loop": true,
+      "rects": [
+        [
+          0,
+          256,
+          256,
+          256
+        ],
+        [
+          256,
+          256,
+          256,
+          256
+        ],
+        [
+          512,
+          256,
+          256,
+          256
+        ],
+        [
+          768,
+          256,
+          256,
+          256
+        ],
+        [
+          1024,
+          256,
+          256,
+          256
+        ],
+        [
+          1280,
+          256,
+          256,
+          256
+        ]
+      ],
+      "note": "fast charger; ground speed ~260-320 u/s"
+    },
+    "growl": {
+      "row": 2,
+      "frames": 3,
+      "fps": 10,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          512,
+          256,
+          256
+        ],
+        [
+          256,
+          512,
+          256,
+          256
+        ],
+        [
+          512,
+          512,
+          256,
+          256
+        ]
+      ],
+      "telegraph_hold_frame": 2,
+      "note": "crouch + snarl; hold frame 2 for the telegraph (0.4s) before lunge"
+    },
+    "lunge": {
+      "row": 3,
+      "frames": 4,
+      "fps": 14,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          768,
+          256,
+          256
+        ],
+        [
+          256,
+          768,
+          256,
+          256
+        ],
+        [
+          512,
+          768,
+          256,
+          256
+        ],
+        [
+          768,
+          768,
+          256,
+          256
+        ]
+      ],
+      "active_hit_frames": [
+        1,
+        2
+      ],
+      "airborne_frames": [
+        1,
+        2
+      ],
+      "note": "frames 1-2 are airborne (not grounded): move the hound in an arc"
+    },
+    "hurt": {
+      "row": 4,
+      "frames": 2,
+      "fps": 10,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          1024,
+          256,
+          256
+        ],
+        [
+          256,
+          1024,
+          256,
+          256
+        ]
+      ],
+      "flash_frame": 0
+    },
+    "death": {
+      "row": 5,
+      "frames": 5,
+      "fps": 8,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          1280,
+          256,
+          256
+        ],
+        [
+          256,
+          1280,
+          256,
+          256
+        ],
+        [
+          512,
+          1280,
+          256,
+          256
+        ],
+        [
+          768,
+          1280,
+          256,
+          256
+        ],
+        [
+          1024,
+          1280,
+          256,
+          256
+        ]
+      ],
+      "flash_frame": 0
+    }
+  }
+}

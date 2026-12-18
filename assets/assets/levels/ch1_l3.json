@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "id": "ch1_l3",
+  "chapter": 0,
+  "level": 2,
+  "name": "Falling Timber",
+  "width": 3400,
+  "height": 720,
+  "theme": "sherwood",
+  "spawn": [140, 360],
+  "par_time_s": 130,
+  "stars": {
+    "villager_goal": 2,
+    "coin_target": 20,
+    "mastery": { "type": "accuracy", "value": 0.52 }
+  },
+  "ground": [
+    { "x": 0, "w": 840 },
+    { "x": 1000, "w": 1100 },
+    { "x": 2260, "w": 1140 }
+  ],
+  "ledges": [
+    { "x": 1080, "y": 220, "w": 160 }
+  ],
+  "hazards": [
+    { "type": "falling_log", "x": 1200, "y": 100 },
+    { "type": "falling_log", "x": 1700, "y": 90 },
+    { "type": "falling_log", "x": 2500, "y": 110 },
+    { "type": "spikes", "x": 2050 }
+  ],
+  "enemies": [
+    { "type": "guard", "x": 700, "patrol": [640, 800] },
+    { "type": "archer", "x": 1140, "y": 220 },
+    { "type": "guard", "x": 2500, "patrol": [2420, 2620] },
+    { "type": "knight", "x": 3050, "patrol": [2960, 3180] }
+  ],
+  "villagers": [
+    { "x": 1400, "face_right": false },
+    { "x": 2700, "face_right": true }
+  ],
+  "pickups": [
+    { "type": "coin", "x": 260, "y": 320 },
+    { "type": "coin", "x": 420, "y": 320 },
+    { "type": "coin", "x": 700, "y": 320 },
+    { "type": "coin", "x": 1100, "y": 320 },
+    { "type": "coin", "x": 1180, "y": 180 },
+    { "type": "coin", "x": 1600, "y": 320 },
+    { "type": "coin", "x": 1800, "y": 320 },
+    { "type": "coin", "x": 2000, "y": 320 },
+    { "type": "coin", "x": 2400, "y": 320 },
+    { "type": "coin", "x": 2800, "y": 320, "value": 5 },
+    { "type": "coin", "x": 3200, "y": 320 }
+  ],
+  "checkpoints": [
+    { "x": 1750 }
+  ],
+  "tutorial": [
+    { "x": 200, "text_key": "tut_falling_log" }
+  ],
+  "decor": [
+    { "prop": "stump", "anim": "objects", "x": 600 },
+    { "prop": "signpost", "anim": "objects", "x": 1750 },
+    { "prop": "rock_large", "anim": "foliage", "x": 2500 },
+    { "prop": "bush_a", "anim": "foliage", "x": 3100 }
+  ]
+}

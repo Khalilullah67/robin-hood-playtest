@@ -1,0 +1,594 @@
+{
+  "character": "vfx",
+  "frame_width": 192,
+  "frame_height": 192,
+  "pivot_px": [
+    96,
+    96
+  ],
+  "pivot_normalized": [
+    0.5,
+    0.5
+  ],
+  "facing": "right",
+  "columns": 8,
+  "rows": 12,
+  "animations": {
+    "hit_spark": {
+      "row": 0,
+      "frames": 6,
+      "fps": 24,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          0,
+          192,
+          192
+        ],
+        [
+          192,
+          0,
+          192,
+          192
+        ],
+        [
+          384,
+          0,
+          192,
+          192
+        ],
+        [
+          576,
+          0,
+          192,
+          192
+        ],
+        [
+          768,
+          0,
+          192,
+          192
+        ],
+        [
+          960,
+          0,
+          192,
+          192
+        ]
+      ],
+      "note": "arrow/melee hit on flesh; pivot = impact point",
+      "display_scale": 0.375,
+      "pivot_px": [
+        96,
+        96
+      ]
+    },
+    "hit_block": {
+      "row": 1,
+      "frames": 5,
+      "fps": 24,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          192,
+          192,
+          192
+        ],
+        [
+          192,
+          192,
+          192,
+          192
+        ],
+        [
+          384,
+          192,
+          192,
+          192
+        ],
+        [
+          576,
+          192,
+          192,
+          192
+        ],
+        [
+          768,
+          192,
+          192,
+          192
+        ]
+      ],
+      "note": "shield/armor block (knight); pivot = impact point",
+      "display_scale": 0.375,
+      "pivot_px": [
+        96,
+        96
+      ]
+    },
+    "impact_wood": {
+      "row": 2,
+      "frames": 5,
+      "fps": 20,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          384,
+          192,
+          192
+        ],
+        [
+          192,
+          384,
+          192,
+          192
+        ],
+        [
+          384,
+          384,
+          192,
+          192
+        ],
+        [
+          576,
+          384,
+          192,
+          192
+        ],
+        [
+          768,
+          384,
+          192,
+          192
+        ]
+      ],
+      "note": "arrow into wood/crate/target; splinters fly LEFT (flip for arrows travelling left)",
+      "display_scale": 0.375,
+      "pivot_px": [
+        96,
+        96
+      ]
+    },
+    "dust_land": {
+      "row": 3,
+      "frames": 6,
+      "fps": 20,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          576,
+          192,
+          192
+        ],
+        [
+          192,
+          576,
+          192,
+          192
+        ],
+        [
+          384,
+          576,
+          192,
+          192
+        ],
+        [
+          576,
+          576,
+          192,
+          192
+        ],
+        [
+          768,
+          576,
+          192,
+          192
+        ],
+        [
+          960,
+          576,
+          192,
+          192
+        ]
+      ],
+      "note": "landing puff; pivot = feet contact on the ground",
+      "display_scale": 0.375,
+      "pivot_px": [
+        96,
+        96
+      ]
+    },
+    "dust_run": {
+      "row": 4,
+      "frames": 5,
+      "fps": 18,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          768,
+          192,
+          192
+        ],
+        [
+          192,
+          768,
+          192,
+          192
+        ],
+        [
+          384,
+          768,
+          192,
+          192
+        ],
+        [
+          576,
+          768,
+          192,
+          192
+        ],
+        [
+          768,
+          768,
+          192,
+          192
+        ]
+      ],
+      "note": "footstep/turn puff behind feet; pivot = feet; flip with facing",
+      "display_scale": 0.375,
+      "pivot_px": [
+        96,
+        96
+      ]
+    },
+    "coin_burst": {
+      "row": 5,
+      "frames": 6,
+      "fps": 24,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          960,
+          192,
+          192
+        ],
+        [
+          192,
+          960,
+          192,
+          192
+        ],
+        [
+          384,
+          960,
+          192,
+          192
+        ],
+        [
+          576,
+          960,
+          192,
+          192
+        ],
+        [
+          768,
+          960,
+          192,
+          192
+        ],
+        [
+          960,
+          960,
+          192,
+          192
+        ]
+      ],
+      "note": "coin collected; pivot = coin centre",
+      "display_scale": 0.375,
+      "pivot_px": [
+        96,
+        96
+      ]
+    },
+    "confetti": {
+      "row": 6,
+      "frames": 8,
+      "fps": 18,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          1152,
+          192,
+          192
+        ],
+        [
+          192,
+          1152,
+          192,
+          192
+        ],
+        [
+          384,
+          1152,
+          192,
+          192
+        ],
+        [
+          576,
+          1152,
+          192,
+          192
+        ],
+        [
+          768,
+          1152,
+          192,
+          192
+        ],
+        [
+          960,
+          1152,
+          192,
+          192
+        ],
+        [
+          1152,
+          1152,
+          192,
+          192
+        ],
+        [
+          1344,
+          1152,
+          192,
+          192
+        ]
+      ],
+      "note": "villager freed / star earned; pivot = villager head",
+      "display_scale": 0.375,
+      "pivot_px": [
+        96,
+        96
+      ]
+    },
+    "death_poof": {
+      "row": 7,
+      "frames": 7,
+      "fps": 18,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          1344,
+          192,
+          192
+        ],
+        [
+          192,
+          1344,
+          192,
+          192
+        ],
+        [
+          384,
+          1344,
+          192,
+          192
+        ],
+        [
+          576,
+          1344,
+          192,
+          192
+        ],
+        [
+          768,
+          1344,
+          192,
+          192
+        ],
+        [
+          960,
+          1344,
+          192,
+          192
+        ],
+        [
+          1152,
+          1344,
+          192,
+          192
+        ]
+      ],
+      "note": "enemy defeated; pivot = body centre",
+      "display_scale": 0.375,
+      "pivot_px": [
+        96,
+        96
+      ]
+    },
+    "charged_trail": {
+      "row": 8,
+      "frames": 4,
+      "fps": 16,
+      "loop": true,
+      "rects": [
+        [
+          0,
+          1536,
+          192,
+          192
+        ],
+        [
+          192,
+          1536,
+          192,
+          192
+        ],
+        [
+          384,
+          1536,
+          192,
+          192
+        ],
+        [
+          576,
+          1536,
+          192,
+          192
+        ]
+      ],
+      "note": "charged arrow trail; pivot = arrow TAIL, trail extends left; rotate with arrow",
+      "display_scale": 0.375,
+      "pivot_px": [
+        96,
+        96
+      ]
+    },
+    "alert_mark": {
+      "row": 9,
+      "frames": 4,
+      "fps": 16,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          1728,
+          192,
+          192
+        ],
+        [
+          192,
+          1728,
+          192,
+          192
+        ],
+        [
+          384,
+          1728,
+          192,
+          192
+        ],
+        [
+          576,
+          1728,
+          192,
+          192
+        ]
+      ],
+      "note": "enemy telegraph \"!\" pop; pivot = enemy head top; hold last frame for the wind-up",
+      "display_scale": 0.375,
+      "pivot_px": [
+        96,
+        96
+      ]
+    },
+    "heart_pickup": {
+      "row": 10,
+      "frames": 6,
+      "fps": 18,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          1920,
+          192,
+          192
+        ],
+        [
+          192,
+          1920,
+          192,
+          192
+        ],
+        [
+          384,
+          1920,
+          192,
+          192
+        ],
+        [
+          576,
+          1920,
+          192,
+          192
+        ],
+        [
+          768,
+          1920,
+          192,
+          192
+        ],
+        [
+          960,
+          1920,
+          192,
+          192
+        ]
+      ],
+      "note": "heart collected / heal; pivot = pickup centre",
+      "display_scale": 0.375,
+      "pivot_px": [
+        96,
+        96
+      ]
+    },
+    "boss_slam": {
+      "row": 11,
+      "frames": 6,
+      "fps": 20,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          2112,
+          192,
+          192
+        ],
+        [
+          192,
+          2112,
+          192,
+          192
+        ],
+        [
+          384,
+          2112,
+          192,
+          192
+        ],
+        [
+          576,
+          2112,
+          192,
+          192
+        ],
+        [
+          768,
+          2112,
+          192,
+          192
+        ],
+        [
+          960,
+          2112,
+          192,
+          192
+        ]
+      ],
+      "note": "boss ground slam shockwave; pivot = ground contact; scale up to 2x for big hits",
+      "display_scale": 0.375,
+      "pivot_px": [
+        96,
+        96
+      ]
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "character": "forest_tiles",
+  "frame_width": 128,
+  "frame_height": 128,
+  "pivot_px": [
+    0,
+    0
+  ],
+  "pivot_normalized": [
+    0.0,
+    1.0
+  ],
+  "facing": "right",
+  "columns": 6,
+  "rows": 4,
+  "animations": {
+    "ground": {
+      "row": 0,
+      "frames": 6,
+      "fps": 1,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          0,
+          128,
+          128
+        ],
+        [
+          128,
+          0,
+          128,
+          128
+        ],
+        [
+          256,
+          0,
+          128,
+          128
+        ],
+        [
+          384,
+          0,
+          128,
+          128
+        ],
+        [
+          512,
+          0,
+          128,
+          128
+        ],
+        [
+          640,
+          0,
+          128,
+          128
+        ]
+      ],
+      "order": [
+        "ground_top_a",
+        "ground_top_b",
+        "ground_fill_a",
+        "ground_fill_b",
+        "ground_edge_l",
+        "ground_edge_r"
+      ],
+      "tile_world_units": 48,
+      "surface_y_px": 16,
+      "note": "unchanged from v1"
+    },
+    "platform": {
+      "row": 1,
+      "frames": 4,
+      "fps": 1,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          128,
+          128,
+          128
+        ],
+        [
+          128,
+          128,
+          128,
+          128
+        ],
+        [
+          256,
+          128,
+          128,
+          128
+        ],
+        [
+          384,
+          128,
+          128,
+          128
+        ]
+      ],
+      "order": [
+        "platform_l",
+        "platform_mid_a",
+        "platform_mid_b",
+        "platform_r"
+      ],
+      "surface_y_px": 16,
+      "note": "unchanged from v1"
+    },
+    "ground_extra": {
+      "row": 2,
+      "frames": 5,
+      "fps": 1,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          256,
+          128,
+          128
+        ],
+        [
+          128,
+          256,
+          128,
+          128
+        ],
+        [
+          256,
+          256,
+          128,
+          128
+        ],
+        [
+          384,
+          256,
+          128,
+          128
+        ],
+        [
+          512,
+          256,
+          128,
+          128
+        ]
+      ],
+      "order": [
+        "ground_top_c",
+        "ground_fill_c",
+        "ground_fill_d",
+        "ground_deep_a",
+        "ground_deep_b"
+      ],
+      "surface_y_px": 16,
+      "note": "top_c: decorated surface (use ~1 in 6). fill_c/d: extra fill variants for row 1. deep_a/b: rows 2+ below the surface (darker, so depth reads)."
+    },
+    "pit": {
+      "row": 3,
+      "frames": 4,
+      "fps": 1,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          384,
+          128,
+          128
+        ],
+        [
+          128,
+          384,
+          128,
+          128
+        ],
+        [
+          256,
+          384,
+          128,
+          128
+        ],
+        [
+          384,
+          384,
+          128,
+          128
+        ]
+      ],
+      "order": [
+        "pit_wall_l",
+        "pit_wall_r",
+        "pit_wall_roots_l",
+        "pit_wall_roots_r"
+      ],
+      "note": "Cliff faces for fill rows beside a gap. _l = face on the LEFT side of a block (gap to its left); _r = gap to its right. Seamless vertically; use under ground_edge_l/r. roots variant ~1 in 3."
+    }
+  }
+}

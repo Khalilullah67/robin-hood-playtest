@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "id": "ch1_l4",
+  "chapter": 0,
+  "level": 3,
+  "name": "Dodge Trail",
+  "width": 3600,
+  "height": 720,
+  "theme": "sherwood",
+  "spawn": [140, 360],
+  "par_time_s": 140,
+  "stars": {
+    "villager_goal": 2,
+    "coin_target": 24,
+    "mastery": { "type": "accuracy", "value": 0.55 }
+  },
+  "ground": [
+    { "x": 0, "w": 620 },
+    { "x": 860, "w": 990 },
+    { "x": 2050, "w": 1550 }
+  ],
+  "ledges": [
+    { "x": 1000, "y": 230, "w": 140 },
+    { "x": 2400, "y": 210, "w": 180 }
+  ],
+  "hazards": [
+    { "type": "rope_bridge", "x": 620, "planks": 5 },
+    { "type": "spikes", "x": 1600 },
+    { "type": "falling_log", "x": 2300, "y": 100 },
+    { "type": "spikes", "x": 2900 }
+  ],
+  "enemies": [
+    { "type": "guard", "x": 1050, "patrol": [980, 1180] },
+    { "type": "archer", "x": 1060, "y": 230 },
+    { "type": "guard", "x": 2300, "patrol": [2220, 2420] },
+    { "type": "archer", "x": 2480, "y": 210 },
+    { "type": "knight", "x": 3200, "patrol": [3120, 3340] }
+  ],
+  "villagers": [
+    { "x": 1400, "face_right": false },
+    { "x": 2650, "face_right": true }
+  ],
+  "pickups": [
+    { "type": "coin", "x": 240, "y": 320 },
+    { "type": "coin", "x": 400, "y": 320 },
+    { "type": "coin", "x": 560, "y": 320 },
+    { "type": "coin", "x": 1000, "y": 320 },
+    { "type": "coin", "x": 1050, "y": 190 },
+    { "type": "coin", "x": 1500, "y": 320 },
+    { "type": "coin", "x": 1700, "y": 320 },
+    { "type": "coin", "x": 2200, "y": 320 },
+    { "type": "coin", "x": 2480, "y": 170 },
+    { "type": "coin", "x": 2800, "y": 320 },
+    { "type": "coin", "x": 3000, "y": 320 },
+    { "type": "coin", "x": 3400, "y": 320, "value": 5 }
+  ],
+  "checkpoints": [
+    { "x": 1750 }
+  ],
+  "tutorial": [
+    { "x": 200, "text_key": "tut_dodge" }
+  ],
+  "decor": [
+    { "prop": "fern", "anim": "foliage", "x": 300 },
+    { "prop": "signpost", "anim": "objects", "x": 1750 },
+    { "prop": "mushrooms", "anim": "objects", "x": 2300 },
+    { "prop": "bush_b", "anim": "foliage", "x": 3400 }
+  ]
+}

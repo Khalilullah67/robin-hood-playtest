@@ -1,0 +1,158 @@
+{
+ "character": "rope_bridge",
+ "frame_width": 128,
+ "frame_height": 128,
+ "pivot_px": [
+  0,
+  70
+ ],
+ "pivot_normalized": [
+  0.0,
+  0.4531
+ ],
+ "facing": "n/a",
+ "columns": 6,
+ "rows": 3,
+ "animations": {
+  "tiles": {
+   "row": 0,
+   "frames": 4,
+   "fps": 1,
+   "loop": false,
+   "rects": [
+    [
+     0,
+     0,
+     128,
+     128
+    ],
+    [
+     128,
+     0,
+     128,
+     128
+    ],
+    [
+     256,
+     0,
+     128,
+     128
+    ],
+    [
+     384,
+     0,
+     128,
+     128
+    ]
+   ],
+   "order": [
+    "plank_mid_a",
+    "plank_mid_b",
+    "plank_broken",
+    "anchor_left"
+   ],
+   "note": "tile width 128px = 48 units; flip anchor_left in-engine for the right end; deck top at y=70px"
+  },
+  "sway": {
+   "row": 1,
+   "frames": 6,
+   "fps": 6,
+   "loop": true,
+   "rects": [
+    [
+     0,
+     128,
+     128,
+     128
+    ],
+    [
+     128,
+     128,
+     128,
+     128
+    ],
+    [
+     256,
+     128,
+     128,
+     128
+    ],
+    [
+     384,
+     128,
+     128,
+     128
+    ],
+    [
+     512,
+     128,
+     128,
+     128
+    ],
+    [
+     640,
+     128,
+     128,
+     128
+    ]
+   ]
+  },
+  "collapse": {
+   "row": 2,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "rects": [
+    [
+     0,
+     256,
+     128,
+     128
+    ],
+    [
+     128,
+     256,
+     128,
+     128
+    ],
+    [
+     256,
+     256,
+     128,
+     128
+    ],
+    [
+     384,
+     256,
+     128,
+     128
+    ],
+    [
+     512,
+     256,
+     128,
+     128
+    ],
+    [
+     640,
+     256,
+     128,
+     128
+    ]
+   ],
+   "note": "tilemap swap: trigger on step, 0.5 s delay"
+  }
+ },
+ "deck_y_px": 70,
+ "display_scale": 0.375,
+ "display_size_px": [
+  48,
+  48
+ ],
+ "tile_order": [
+  "plank_mid_a",
+  "plank_mid_b",
+  "plank_broken",
+  "anchor_left"
+ ]
+}

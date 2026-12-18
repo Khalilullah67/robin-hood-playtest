@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "id": "ch1_l7",
+  "chapter": 0,
+  "level": 6,
+  "name": "Tight Timber",
+  "width": 4200,
+  "height": 720,
+  "theme": "sherwood",
+  "spawn": [140, 360],
+  "par_time_s": 170,
+  "stars": {
+    "villager_goal": 3,
+    "coin_target": 26,
+    "mastery": { "type": "accuracy", "value": 0.60 }
+  },
+  "ground": [
+    { "x": 0, "w": 550 },
+    { "x": 750, "w": 600 },
+    { "x": 1550, "w": 550 },
+    { "x": 2300, "w": 600 },
+    { "x": 3100, "w": 1100 }
+  ],
+  "ledges": [
+    { "x": 900, "y": 230, "w": 120 },
+    { "x": 1700, "y": 200, "w": 140 },
+    { "x": 2500, "y": 220, "w": 130 },
+    { "x": 3600, "y": 210, "w": 160 }
+  ],
+  "hazards": [
+    { "type": "rope_bridge", "x": 550, "planks": 5 },
+    { "type": "spikes", "x": 1250 },
+    { "type": "falling_log", "x": 1750, "y": 90 },
+    { "type": "spikes", "x": 2000 },
+    { "type": "falling_log", "x": 2550, "y": 100 },
+    { "type": "spikes", "x": 2750 }
+  ],
+  "enemies": [
+    { "type": "guard", "x": 950, "patrol": [880, 1080] },
+    { "type": "archer", "x": 960, "y": 230 },
+    { "type": "guard", "x": 2550, "patrol": [2460, 2680] },
+    { "type": "archer", "x": 2560, "y": 220 },
+    { "type": "archer", "x": 3680, "y": 210 },
+    { "type": "knight", "x": 3900, "patrol": [3820, 4020] }
+  ],
+  "villagers": [
+    { "x": 1100, "face_right": false },
+    { "x": 1900, "face_right": true },
+    { "x": 3300, "face_right": false }
+  ],
+  "pickups": [
+    { "type": "coin", "x": 220, "y": 320 },
+    { "type": "coin", "x": 380, "y": 320 },
+    { "type": "coin", "x": 900, "y": 320 },
+    { "type": "coin", "x": 960, "y": 190 },
+    { "type": "coin", "x": 1200, "y": 320 },
+    { "type": "coin", "x": 1650, "y": 320 },
+    { "type": "coin", "x": 1760, "y": 160 },
+    { "type": "coin", "x": 2000, "y": 320 },
+    { "type": "coin", "x": 2400, "y": 320 },
+    { "type": "coin", "x": 2560, "y": 180 },
+    { "type": "coin", "x": 2800, "y": 320 },
+    { "type": "coin", "x": 3480, "y": 320 },
+    { "type": "coin", "x": 4000, "y": 320, "value": 5 }
+  ],
+  "checkpoints": [
+    { "x": 1600 },
+    { "x": 3100 }
+  ],
+  "decor": [
+    { "prop": "signpost", "anim": "objects", "x": 1600 },
+    { "prop": "signpost", "anim": "objects", "x": 3100 },
+    { "prop": "bush_b", "anim": "foliage", "x": 500 },
+    { "prop": "rock_small", "anim": "foliage", "x": 3200 },
+    { "prop": "campfire", "anim": "campfire", "x": 3600, "priority": 0 }
+  ]
+}

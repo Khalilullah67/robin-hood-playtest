@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "ch1_l8",
+  "chapter": 0,
+  "level": 7,
+  "name": "Captain's Clearing",
+  "width": 2800,
+  "height": 720,
+  "theme": "sherwood",
+  "spawn": [140, 360],
+  "par_time_s": 150,
+  "stars": {
+    "villager_goal": 1,
+    "coin_target": 18,
+    "mastery": { "type": "accuracy", "value": 0.50 }
+  },
+  "ground": [
+    { "x": 0, "w": 700 },
+    { "x": 860, "w": 1940 }
+  ],
+  "ledges": [
+    { "x": 640, "y": 230, "w": 60 }
+  ],
+  "hazards": [
+    { "type": "spikes", "x": 580 },
+    { "type": "falling_log", "x": 1100, "y": 100 }
+  ],
+  "enemies": [
+    { "type": "guard", "x": 660, "patrol": [620, 700] },
+    { "type": "archer", "x": 660, "y": 230 }
+  ],
+  "villagers": [
+    { "x": 1280, "face_right": false }
+  ],
+  "pickups": [
+    { "type": "coin", "x": 220, "y": 320 },
+    { "type": "coin", "x": 360, "y": 320 },
+    { "type": "coin", "x": 560, "y": 190 },
+    { "type": "coin", "x": 900, "y": 320 },
+    { "type": "coin", "x": 1100, "y": 320 },
+    { "type": "coin", "x": 1300, "y": 320 },
+    { "type": "coin", "x": 1500, "y": 320 },
+    { "type": "coin", "x": 2000, "y": 320, "value": 5 },
+    { "type": "coin", "x": 2400, "y": 320, "value": 5 }
+  ],
+  "checkpoints": [
+    { "x": 1350 }
+  ],
+  "boss": {
+    "type": "forest_captain",
+    "arena": [1500, 2750],
+    "x": 2125
+  },
+  "decor": [
+    { "prop": "bush_a", "anim": "foliage", "x": 200 },
+    { "prop": "signpost", "anim": "objects", "x": 1350 },
+    { "prop": "rock_large", "anim": "foliage", "x": 1800 },
+    { "prop": "campfire", "anim": "campfire", "x": 1280, "priority": 0 },
+    { "prop": "bush_b", "anim": "foliage", "x": 2600 }
+  ]
+}

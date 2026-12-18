@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "ch1_l1",
+  "chapter": 0,
+  "level": 0,
+  "name": "Sherwood Road",
+  "width": 3400,
+  "height": 720,
+  "theme": "sherwood",
+  "spawn": [140, 360],
+  "par_time_s": 120,
+  "stars": {
+    "villager_goal": 1,
+    "coin_target": 24,
+    "mastery": { "type": "accuracy", "value": 0.45 }
+  },
+  "ground": [
+    { "x": 0, "w": 600 },
+    { "x": 840, "w": 2560 }
+  ],
+  "ledges": [
+    { "x": 1040, "y": 220, "w": 200 }
+  ],
+  "hazards": [
+    { "type": "rope_bridge", "x": 600, "planks": 5 },
+    { "type": "spikes", "x": 1960 },
+    { "type": "falling_log", "x": 2550, "y": 110 }
+  ],
+  "enemies": [
+    { "type": "guard", "x": 950, "patrol": [900, 1050] },
+    { "type": "archer", "x": 1120, "y": 220 },
+    { "type": "guard", "x": 1780, "patrol": [1720, 1840] },
+    { "type": "guard", "x": 1900, "patrol": [1840, 1980] },
+    { "type": "knight", "x": 2950, "patrol": [2880, 3050] }
+  ],
+  "villagers": [
+    { "x": 3200, "face_right": false }
+  ],
+  "pickups": [
+    { "type": "coin", "x": 220, "y": 320 },
+    { "type": "coin", "x": 300, "y": 320 },
+    { "type": "coin", "x": 400, "y": 320 },
+    { "type": "coin", "x": 500, "y": 320 },
+    { "type": "coin", "x": 780, "y": 320, "value": 5 },
+    { "type": "coin", "x": 1080, "y": 180 },
+    { "type": "coin", "x": 1140, "y": 180 },
+    { "type": "coin", "x": 1400, "y": 320 },
+    { "type": "coin", "x": 1520, "y": 320 },
+    { "type": "coin", "x": 1640, "y": 320 },
+    { "type": "coin", "x": 2300, "y": 320, "value": 5 },
+    { "type": "coin", "x": 2700, "y": 320 },
+    { "type": "coin", "x": 3000, "y": 320, "value": 5 }
+  ],
+  "checkpoints": [
+    { "x": 2400 }
+  ],
+  "decor": [
+    { "prop": "bush_a", "anim": "foliage", "x": 200 },
+    { "prop": "fern", "anim": "foliage", "x": 340 },
+    { "prop": "grass_tuft", "anim": "foliage", "x": 480 },
+    { "prop": "stump", "anim": "objects", "x": 760 },
+    { "prop": "rock_small", "anim": "foliage", "x": 960 },
+    { "prop": "signpost", "anim": "objects", "x": 1280 },
+    { "prop": "bush_b", "anim": "foliage", "x": 1500 },
+    { "prop": "grass_tuft", "anim": "foliage", "x": 1620 },
+    { "prop": "mushrooms", "anim": "objects", "x": 2100 },
+    { "prop": "signpost", "anim": "objects", "x": 2400 },
+    { "prop": "rock_large", "anim": "foliage", "x": 2550 },
+    { "prop": "bush_a", "anim": "foliage", "x": 2900 },
+    { "prop": "campfire", "anim": "campfire", "x": 3200, "priority": 0 },
+    { "prop": "signpost", "anim": "objects", "x": 3300 }
+  ],
+  "tutorial": [
+    { "x": 100, "text_key": "tut_move" }
+  ]
+}

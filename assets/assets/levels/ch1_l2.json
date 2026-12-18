@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "ch1_l2",
+  "chapter": 0,
+  "level": 1,
+  "name": "Spike Hollow",
+  "width": 3200,
+  "height": 720,
+  "theme": "sherwood",
+  "spawn": [140, 360],
+  "par_time_s": 120,
+  "stars": {
+    "villager_goal": 2,
+    "coin_target": 22,
+    "mastery": { "type": "accuracy", "value": 0.50 }
+  },
+  "ground": [
+    { "x": 0, "w": 740 },
+    { "x": 900, "w": 900 },
+    { "x": 1960, "w": 1240 }
+  ],
+  "ledges": [
+    { "x": 1080, "y": 240, "w": 160 },
+    { "x": 2300, "y": 230, "w": 180 }
+  ],
+  "hazards": [
+    { "type": "spikes", "x": 620 },
+    { "type": "spikes", "x": 1680 },
+    { "type": "spikes", "x": 2120 }
+  ],
+  "enemies": [
+    { "type": "guard", "x": 1100, "patrol": [1040, 1180] },
+    { "type": "archer", "x": 1120, "y": 240 },
+    { "type": "guard", "x": 2300, "patrol": [2220, 2420] },
+    { "type": "knight", "x": 2850, "patrol": [2760, 2980] }
+  ],
+  "villagers": [
+    { "x": 1500, "face_right": false },
+    { "x": 2550, "face_right": true }
+  ],
+  "pickups": [
+    { "type": "coin", "x": 220, "y": 320 },
+    { "type": "coin", "x": 380, "y": 320 },
+    { "type": "coin", "x": 540, "y": 320 },
+    { "type": "coin", "x": 980, "y": 320 },
+    { "type": "coin", "x": 1080, "y": 200 },
+    { "type": "coin", "x": 1240, "y": 320 },
+    { "type": "coin", "x": 1500, "y": 320 },
+    { "type": "coin", "x": 1680, "y": 320 },
+    { "type": "coin", "x": 2200, "y": 320 },
+    { "type": "coin", "x": 2380, "y": 190 },
+    { "type": "coin", "x": 2700, "y": 320 },
+    { "type": "coin", "x": 3000, "y": 320, "value": 5 }
+  ],
+  "checkpoints": [
+    { "x": 1600 }
+  ],
+  "decor": [
+    { "prop": "bush_a", "anim": "foliage", "x": 200 },
+    { "prop": "signpost", "anim": "objects", "x": 1600 },
+    { "prop": "rock_small", "anim": "foliage", "x": 2400 },
+    { "prop": "bush_b", "anim": "foliage", "x": 2900 }
+  ]
+}

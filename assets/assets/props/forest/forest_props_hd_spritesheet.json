@@ -1,0 +1,148 @@
+{
+  "character": "forest_props",
+  "frame_width": 192,
+  "frame_height": 192,
+  "pivot_px": [
+    96,
+    176
+  ],
+  "pivot_normalized": [
+    0.5,
+    0.0833
+  ],
+  "facing": "n/a",
+  "columns": 6,
+  "rows": 3,
+  "animations": {
+    "foliage": {
+      "row": 0,
+      "frames": 6,
+      "fps": 1,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          0,
+          192,
+          192
+        ],
+        [
+          192,
+          0,
+          192,
+          192
+        ],
+        [
+          384,
+          0,
+          192,
+          192
+        ],
+        [
+          576,
+          0,
+          192,
+          192
+        ],
+        [
+          768,
+          0,
+          192,
+          192
+        ],
+        [
+          960,
+          0,
+          192,
+          192
+        ]
+      ],
+      "order": [
+        "bush_a",
+        "bush_b",
+        "fern",
+        "grass_tuft",
+        "rock_small",
+        "rock_large"
+      ]
+    },
+    "objects": {
+      "row": 1,
+      "frames": 5,
+      "fps": 1,
+      "loop": false,
+      "rects": [
+        [
+          0,
+          192,
+          192,
+          192
+        ],
+        [
+          192,
+          192,
+          192,
+          192
+        ],
+        [
+          384,
+          192,
+          192,
+          192
+        ],
+        [
+          576,
+          192,
+          192,
+          192
+        ],
+        [
+          768,
+          192,
+          192,
+          192
+        ]
+      ],
+      "order": [
+        "mushrooms",
+        "stump",
+        "signpost",
+        "crates_barrel",
+        "log_pile"
+      ]
+    },
+    "campfire": {
+      "row": 2,
+      "frames": 4,
+      "fps": 8,
+      "loop": true,
+      "rects": [
+        [
+          0,
+          384,
+          192,
+          192
+        ],
+        [
+          192,
+          384,
+          192,
+          192
+        ],
+        [
+          384,
+          384,
+          192,
+          192
+        ],
+        [
+          576,
+          384,
+          192,
+          192
+        ]
+      ],
+      "note": "decor; could double as a checkpoint variant"
+    }
+  }
+}
